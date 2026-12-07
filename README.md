@@ -1,4 +1,4 @@
-# contextos-actions
+# tscd-p10-contextos
 
 Workflow de ejemplo sobre los contextos de GitHub Actions (práctica 10 de TSCD).
 
